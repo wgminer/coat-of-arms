@@ -115,12 +115,28 @@ function sortArms(arms) {
   });
 }
 
+// The most elaborate drawings, shown first because they reward zooming in.
+const INTRICATE = [
+  'greater-coat-of-arms-of-sweden',
+  'coat-of-arms-of-the-russian-empire',
+  'grand-royal-coat-of-arms-of-france-navarre-1',
+  'great-royal-coat-of-arms-of-the-two-sicilies',
+  'royal-coat-of-arms-of-denmark',
+  'coat-of-arms-of-canada',
+  'greater-coat-of-arms-of-the-grand-duke-of-luxembourg-2000',
+  'royal-coat-of-arms-of-the-united-kingdom',
+];
+
 function getVisibleList() {
-  return sortArms(getFilteredArms());
+  const list = sortArms(getFilteredArms());
+  if (state.filter !== 'All' || state.shuffled) return list;
+  const picks = INTRICATE.map((slug) => list.find((arm) => slugOf(arm) === slug)).filter(Boolean);
+  return [...picks.map((arm) => ({ ...arm, pick: true })), ...list.filter((arm) => !picks.includes(arm))];
 }
 
 function getDivider(arm) {
   if (state.shuffled) return null;
+  if (arm.pick) return { key: 'intricate', label: 'Most intricate' };
   if (state.filter === 'All') {
     return { key: arm.region, label: getRegionLabel(arm.region) };
   }

@@ -129,7 +129,7 @@ const RAW = [
   ['Coat of arms of the Russian Empire.svg', 'Russian Empire', 'europe', 'europe-east', 1883, 'The double-headed eagle of the Romanovs, surrounded by the arms of the empire\'s lands.', 'Russia'],
   ['Middle Coat of Arms of the Russian Empire.svg', 'Russian Empire (middle)', 'europe', 'europe-east', 1883, 'The middle achievement of imperial Russia with full mantle and imperial crown.', 'Russia'],
   ['Lesser Coat of Arms of Russian Empire.svg', 'Russian Empire (lesser)', 'europe', 'europe-east', 1883, 'The simplified imperial eagle used on everyday documents and seals.', 'Russia'],
-  ['Greater coat of arms of Sweden.svg', 'Sweden (grand)', 'europe', 'europe-nordic', 1908, 'The greater arms of Sweden quartering the three crowns and House of Bjelbo.', 'Sweden'],
+  ['Greater coat of arms of Sweden.svg', 'Sweden (grand)', 'europe', 'europe-nordic', 1908, 'The greater arms of Sweden quartering the three crowns and the lion of the House of Bjelbo.', 'Sweden'],
   ['Coat of arms of Sweden.svg', 'Sweden', 'europe', 'europe-nordic', 1908, 'The three crowns of Sweden on a blue field — one of the oldest national emblems in Europe.', 'Sweden'],
   ['Royal coat of arms of Denmark.svg', 'Denmark', 'europe', 'europe-nordic', 1194, 'Among the oldest royal arms in continuous use — three blue lions and nine hearts since the 12th century.', 'Denmark'],
   ['Coat of arms of Norway.svg', 'Norway', 'europe', 'europe-nordic', 1280, 'The crowned lion of Norway, holding the axe of Saint Olav since about 1280.', 'Norway'],
