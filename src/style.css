@@ -426,12 +426,14 @@ html.viewer-open {
   }
 
   .controls {
-    width: 100%;
+    flex: 1 0 100%;
     justify-content: flex-start;
   }
 
   .chips {
     flex: 1;
+    min-width: 0;
+    align-items: center;
     flex-wrap: nowrap;
     overflow-x: auto;
     justify-content: flex-start;
