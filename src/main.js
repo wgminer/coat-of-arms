@@ -42,7 +42,7 @@ app.innerHTML = `
       </button>
     </div>
   </header>
-  <p class="intro">92 coats of arms, most of them European. Each has a date and a short note on its history. Select one to zoom in.</p>
+  <p class="intro">Coats of Arms around the world and through history</p>
   <main class="grid" id="grid" aria-live="polite"></main>
   <footer class="footer">
     <p>Every image comes from Wikimedia Commons, resized and converted to WebP. Many are under Creative Commons licenses, so each artist is credited in the viewer and below. Images under a ShareAlike license stay under that license here.</p>
