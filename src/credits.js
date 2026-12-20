@@ -811,5 +811,593 @@ export const CREDITS = {
     "licenseUrl": "",
     "required": false,
     "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_Sri_Lanka.svg"
+  },
+  "Great coat of arms of Belgium.svg": {
+    "author": "Sodacan, Katepanomegas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Great_coat_of_arms_of_Belgium.svg"
+  },
+  "Coat of arms of Bulgaria.svg": {
+    "author": "Пакко",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Bulgaria.svg"
+  },
+  "Coat of arms of Serbia.svg": {
+    "author": "upload: User:Rokerismoravee",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Serbia.svg"
+  },
+  "Coat of arms of Romania.svg": {
+    "author": "Multichill (uploader)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Romania.svg"
+  },
+  "Greater coat of arms of Georgia.svg": {
+    "author": "Mamuka Gongadze; SVG creator Vakhtang Jokhadze from F l a n k e r 's Image:Coat of arms of Georgia.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Greater_coat_of_arms_of_Georgia.svg"
+  },
+  "Coat of arms of the Czech Republic.svg": {
+    "author": "Zscout370 (uploader)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Czech_Republic.svg"
+  },
+  "Coat of arms of Croatia.svg": {
+    "author": "Haisollokopas (uploader)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Croatia.svg"
+  },
+  "Coat of arms of Slovenia (Pantone).svg": {
+    "author": "Republic of Slovenia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Slovenia_(Pantone).svg"
+  },
+  "Coat of arms of Slovakia.svg": {
+    "author": "Tlusťa",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Slovakia.svg"
+  },
+  "Coat of arms of Moldova.svg": {
+    "author": "Kamran.nef (uploader)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Moldova.svg"
+  },
+  "Herb Polski.svg": {
+    "author": "Zygmunt Kamiński / Andrzej Heidrich",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Herb_Polski.svg"
+  },
+  "Coat of arms of Estonia.svg": {
+    "author": "Riigikantselei",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Estonia.svg"
+  },
+  "Coat of arms of Andorra.svg": {
+    "author": "PavelD; Current version as of 8 February 2008: HansenBCN",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Andorra.svg"
+  },
+  "Coat of arms of Malta.svg": {
+    "author": "Tonyjeff, based on national symbol.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Malta.svg"
+  },
+  "Coat of arms of Greece.svg": {
+    "author": "File:Coat of Arms of Greece (Ministries).svg: Tonyjeff, based on national symbol / derivative work: Philly boy92",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Greece.svg"
+  },
+  "Coat of arms of Bosnia and Herzegovina.svg": {
+    "author": "Andrew Pertsev (uploader)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Bosnia_and_Herzegovina.svg"
+  },
+  "Armoiries de la ville de Paris (1949).svg": {
+    "author": "RaphaëlMignon",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Armoiries_de_la_ville_de_Paris_(1949).svg"
+  },
+  "Coat of Arms of The City of London.svg": {
+    "author": "Sodacan",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_The_City_of_London.svg"
+  },
+  "Wapen van Amsterdam.svg": {
+    "author": "Unknown, SVG by User:Arch",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Wapen_van_Amsterdam.svg"
+  },
+  "DEU Berlin COA.svg": {
+    "author": "Jwnabd (uploader)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:DEU_Berlin_COA.svg"
+  },
+  "Coat of arms of the Faroe Islands.svg": {
+    "author": "Marmelad",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Faroe_Islands.svg"
+  },
+  "Coat of arms of the Isle of Man.svg": {
+    "author": "FXXX",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Isle_of_Man.svg"
+  },
+  "Coat of Arms of Gibraltar.svg": {
+    "author": "Heralder, elements from File:Coat of arms of Gibraltar1.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Gibraltar.svg"
+  },
+  "Royal arms of Aragon.svg": {
+    "author": "Heralder",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_arms_of_Aragon.svg"
+  },
+  "Coat of arms of Greenland.svg": {
+    "author": "Octane",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Greenland.svg"
+  },
+  "Coat of arms of Antigua and Barbuda.svg": {
+    "author": "LadyofHats, based on a bitmap by Ralf Hartemink",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Antigua_and_Barbuda.svg"
+  },
+  "Coat of arms of the Bahamas.svg": {
+    "author": "Autor of SVG image: Ivangricenko",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Bahamas.svg"
+  },
+  "Coat of arms of Grenada.svg": {
+    "author": "Sodacan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Grenada.svg"
+  },
+  "Coat of Arms of the Commonwealth of Dominica.svg": {
+    "author": "BaronJaguar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_the_Commonwealth_of_Dominica.svg"
+  },
+  "Coat of arms of Trinidad and Tobago (2025).svg": {
+    "author": "BaronJaguar",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Trinidad_and_Tobago_(2025).svg"
+  },
+  "Coat of arms of Guatemala with background.svg": {
+    "author": "K21edgo",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Guatemala_with_background.svg"
+  },
+  "Coat of arms of Brazil.svg": {
+    "author": "Jarekt (uploader)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Brazil.svg"
+  },
+  "Coat of arms of Costa Rica.svg": {
+    "author": "original from xrmap flag collection 2.9, HansenBCN",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Costa_Rica.svg"
+  },
+  "Coat of arms of Cuba.svg": {
+    "author": "Miguel Teurbe Tolón",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Cuba.svg"
+  },
+  "Coat of arms of Venezuela.svg": {
+    "author": "Tcfc2349 (uploader)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Venezuela.svg"
+  },
+  "Coat of arms of Panama.svg": {
+    "author": "Milenioscuro",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Panama.svg"
+  },
+  "Coat of arms of the Dominican Republic.svg": {
+    "author": "Risantana (uploader)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Dominican_Republic.svg"
+  },
+  "Coat of arms of Saint Lucia.svg": {
+    "author": "Diafora",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Saint_Lucia.svg"
+  },
+  "Coat of Arms of Guyana (relief).svg": {
+    "author": "Prez001",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Guyana_(relief).svg"
+  },
+  "Coat of arms of Suriname.svg": {
+    "author": "Coat of arms of Suriname.png: Brokopondo derivative work: Completefailure",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Suriname.svg"
+  },
+  "Coat of Arms of Saint Kitts and Nevis.svg": {
+    "author": "BaronJaguar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Saint_Kitts_and_Nevis.svg"
+  },
+  "Coat of arms of Saint Vincent and the Grenadines.svg": {
+    "author": "Prez001",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Saint_Vincent_and_the_Grenadines.svg"
+  },
+  "Coat of arms of Argentina.svg": {
+    "author": "Dexxter, based on the official National Symbol and on the before work by Tonyjeff. The sun was extracted from File:Sol de Mayo-Bandera de Argentina.svg, created by the user Barcex.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Argentina.svg"
+  },
+  "Escudo nacional del Perú (Ley 32251).svg": {
+    "author": "Restauración e ilustración gráfica de Carlos Tenicela Ninamango ( Carlostenicela), según consta en el dictamen de la Ley N.° 32251 (Comisión de Constitución y Reglamento, Proyecto de Ley 5836/2023-PE). Gráfica adoptada como oficial por el Congreso de la República del Perú.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Escudo_nacional_del_Per%C3%BA_(Ley_32251).svg"
+  },
+  "Coat of arms of Bermuda.svg": {
+    "author": "First version: User:Escondites Second version: User:Cronholm144",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Bermuda.svg"
+  },
+  "Cayman Islands Coat of Arms.svg": {
+    "author": "SheLikesHeraldry",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Cayman_Islands_Coat_of_Arms.svg"
+  },
+  "Coat of Arms of the Falkland Islands (relief).svg": {
+    "author": "Escondites and Echando una mano",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_the_Falkland_Islands_(relief).svg"
+  },
+  "Coat of Arms of Newfoundland and Labrador.svg": {
+    "author": "Echando una mano, some elements by Sodacan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Newfoundland_and_Labrador.svg"
+  },
+  "Coat of arms of Nunavut.svg": {
+    "author": "Sodacan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Nunavut.svg"
+  },
+  "Coat of arms of Quebec (without crown).svg": {
+    "author": "Sodacan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Quebec_(without_crown).svg"
+  },
+  "Coat of arms of British Columbia.svg": {
+    "author": "Leonid 2",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_British_Columbia.svg"
+  },
+  "Coat of arms of Anguilla.svg": {
+    "author": "Vectorized by Froztbyte",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Anguilla.svg"
+  },
+  "Coat of arms of the Turks and Caicos Islands.svg": {
+    "author": "Josedar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Turks_and_Caicos_Islands.svg"
+  },
+  "Coat of arms of South Georgia and the South Sandwich Islands.svg": {
+    "author": "PavelD",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_South_Georgia_and_the_South_Sandwich_Islands.svg"
+  },
+  "Coat of arms of Zimbabwe.svg": {
+    "author": "FischX, Meul",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Zimbabwe.svg"
+  },
+  "Coat of arms of Namibia.svg": {
+    "author": "Femfem5 (uploader)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Namibia.svg"
+  },
+  "Coat of arms of Ghana.svg": {
+    "author": "Sodacan",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Ghana.svg"
+  },
+  "Coat of arms of Mauritius (Original version).svg": {
+    "author": "Yash400",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Mauritius_(Original_version).svg"
+  },
+  "Coat of arms of The Gambia.svg": {
+    "author": "Original design by Nicholas Potin, vectorised by user:Fenn-O-maniC",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_The_Gambia.svg"
+  },
+  "Coat of arms of Tanzania.svg": {
+    "author": "FischX",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Tanzania.svg"
+  },
+  "Coat of arms of Malawi.svg": {
+    "author": "Sodacan",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Malawi.svg"
+  },
+  "Coat of arms of Cameroon.svg": {
+    "author": "Original: Unknown author Vector: Connormah",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Cameroon.svg"
+  },
+  "Coat of Arms of the Ivory Coast.svg": {
+    "author": "Romero13",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_the_Ivory_Coast.svg"
+  },
+  "Coat of arms of Egypt (Official).svg": {
+    "author": "Flag of Egypt (variant).svg: F l a n k e r from original Flag of Egypt.svg / derivative work: Fry1989",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Egypt_(Official).svg"
+  },
+  "Armoiries du Togo.svg": {
+    "author": "Edem Fiadjoe",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Armoiries_du_Togo.svg"
+  },
+  "Emblem of Mozambique.svg": {
+    "author": "Jam123",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_Mozambique.svg"
+  },
+  "Coat of arms of Liberia.svg": {
+    "author": "FXXX",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Liberia.svg"
+  },
+  "Seal of Madagascar.svg": {
+    "author": "Ndriana",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Seal_of_Madagascar.svg"
+  },
+  "Coat of arms of Tunisia.svg": {
+    "author": "FXXX",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Tunisia.svg"
+  },
+  "Coat of arms of Senegal (official version).svg": {
+    "author": "Government of Senegal",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Senegal_(official_version).svg"
+  },
+  "Coat of arms of Rwanda.svg": {
+    "author": "FischX and Zscout370",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Rwanda.svg"
+  },
+  "Coat of Arms of Saint Helena.svg": {
+    "author": "Di (they-them)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Saint_Helena.svg"
+  },
+  "Coat of arms of the Philippines.svg": {
+    "author": "Galo Ocampo",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Philippines.svg"
+  },
+  "Emblem of Brunei.svg": {
+    "author": "extracted from the flag of Brunei, provided at the Open Clip Art website.",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_Brunei.svg"
+  },
+  "Coat of arms of Armenia.svg": {
+    "author": "HapHaxion (uploader)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Armenia.svg"
+  },
+  "National emblem of Bangladesh.svg": {
+    "author": "Tonyjeff, based on national symbol",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:National_emblem_of_Bangladesh.svg"
+  },
+  "National emblem of Indonesia Garuda Pancasila.svg": {
+    "author": "Gunawan Kartapranata",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:National_emblem_of_Indonesia_Garuda_Pancasila.svg"
+  },
+  "Emblem of Thailand.svg": {
+    "author": "Sodacan",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_Thailand.svg"
+  },
+  "Emblem of the State of Kuwait.svg": {
+    "author": "AK Alrabah",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_State_of_Kuwait.svg"
+  },
+  "Coat of arms of Tuvalu.svg": {
+    "author": "Denelson83",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Tuvalu.svg"
+  },
+  "Coat of arms of Vanuatu.svg": {
+    "author": "Sodacan",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Vanuatu.svg"
+  },
+  "Coat of arms of the Solomon Islands.svg": {
+    "author": "Prez001",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Solomon_Islands.svg"
+  },
+  "Coat of arms of Kiribati.svg": {
+    "author": "Femfem5 (uploader)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "required": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Kiribati.svg"
+  },
+  "Public Seal of Samoa.svg": {
+    "author": "Simitukidia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "required": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Public_Seal_of_Samoa.svg"
   }
 };

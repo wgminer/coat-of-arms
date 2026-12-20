@@ -17,7 +17,7 @@ const text = (html = '') =>
 function author(m, user) {
   const name = text(m.Attribution?.value) || text(m.Artist?.value);
   if (/^This .*vector image includes elements/i.test(name)) return `${user} (uploader) and the authors of its source files`;
-  if (!name || /^See file history/i.test(name)) return `${user} (uploader)`;
+  if (!name || /see file history/i.test(name)) return `${user} (uploader)`;
   return name
     .replace(/\s*(This (W3C|vector)|i? ?The source code of this SVG)[\s\S]*$/i, '')
     .replace(/\(Originalbeschreibung[\s\S]*$/, '')

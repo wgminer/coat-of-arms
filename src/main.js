@@ -145,6 +145,7 @@ const OUTLINED = [
   'lesser-coat-of-arms-of-russian-empire',
   'coat-of-arms-of-chile',
   'coat-of-arms-of-uganda',
+  'coat-of-arms-of-south-georgia-and-the-south-sandwich-islands',
 ];
 const artClass = (arm) => {
   if (INVERTED.includes(slugOf(arm))) return 'inverted';
