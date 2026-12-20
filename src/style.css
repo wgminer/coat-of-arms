@@ -97,13 +97,8 @@ html.viewer-open {
 }
 
 .filter:hover,
-.shuffle-btn:hover,
-.shuffle-btn[aria-pressed='true'] {
+.shuffle-btn:hover {
   border-color: var(--gold);
-}
-
-.shuffle-btn[aria-pressed='true'] {
-  color: var(--gold);
 }
 
 .filter:focus-visible,

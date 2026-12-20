@@ -46,7 +46,7 @@ app.innerHTML = `
       <select class="filter" id="filter" aria-label="Region" autocomplete="off">
         ${GROUPS.map(({ label }) => `<option>${label}</option>`).join('')}
       </select>
-      <button class="shuffle-btn" id="shuffle-btn" type="button" aria-pressed="false">
+      <button class="shuffle-btn" id="shuffle-btn" type="button">
         Shuffle
       </button>
     </div>
@@ -102,23 +102,25 @@ let opener = null;
 
 const activeRegions = () => GROUPS.find((group) => group.label === state.filter).regions;
 // A single region is divided by era, anything wider by region.
-const dividesByEra = () => activeRegions()?.length === 1;
+const dividesByEra = () => activeRegions().length === 1;
 
 function getFilteredArms() {
-  const regions = activeRegions();
-  return regions ? ARMS.filter((arm) => regions.includes(arm.region)) : [...ARMS];
+  return ARMS.filter((arm) => activeRegions().includes(arm.region));
 }
 
-function sortArms(arms) {
-  if (state.shuffled) {
-    const copy = [...arms];
-    for (let i = copy.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [copy[i], copy[j]] = [copy[j], copy[i]];
-    }
-    return copy;
+function shuffle(arms) {
+  const copy = [...arms];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
   }
+  return copy;
+}
 
+// All is always random. The order holds until Shuffle is pressed or the page reloads.
+let allOrder = shuffle(ARMS);
+
+function sortArms(arms) {
   if (!dividesByEra()) {
     return [...arms].sort((a, b) => {
       const byRegion = getRegionOrder(a.region) - getRegionOrder(b.region);
@@ -132,27 +134,17 @@ function sortArms(arms) {
   });
 }
 
-// The most elaborate drawings, shown first because they reward zooming in.
-const INTRICATE = [
-  'greater-coat-of-arms-of-sweden',
-  'coat-of-arms-of-the-russian-empire',
-  'grand-royal-coat-of-arms-of-france-navarre-1',
-  'great-royal-coat-of-arms-of-the-two-sicilies',
-  'royal-coat-of-arms-of-denmark',
-  'coat-of-arms-of-canada',
-  'greater-coat-of-arms-of-the-grand-duke-of-luxembourg-2000',
-  'royal-coat-of-arms-of-the-united-kingdom',
-];
-
 // Solid black emblems, flipped to white so they show on the black page.
 const INVERTED = ['coat-of-arms-of-iran', 'national-emblem-of-india'];
 
-// Black eagles with no shield behind them, outlined so they show on the black page.
+// Art with large black areas at its edge, outlined so they show on the black page.
 const OUTLINED = [
   'coat-of-arms-of-austria',
   'coat-of-arms-of-prussia',
   'middle-coat-of-arms-of-the-russian-empire',
   'lesser-coat-of-arms-of-russian-empire',
+  'coat-of-arms-of-chile',
+  'coat-of-arms-of-uganda',
 ];
 const artClass = (arm) => {
   if (INVERTED.includes(slugOf(arm))) return 'inverted';
@@ -160,15 +152,12 @@ const artClass = (arm) => {
 };
 
 function getVisibleList() {
-  const list = sortArms(getFilteredArms());
-  if (state.filter !== 'All' || state.shuffled) return list;
-  const picks = INTRICATE.map((slug) => list.find((arm) => slugOf(arm) === slug)).filter(Boolean);
-  return [...picks.map((arm) => ({ ...arm, pick: true })), ...list.filter((arm) => !picks.includes(arm))];
+  if (state.filter === 'All') return allOrder;
+  return state.shuffled ? shuffle(getFilteredArms()) : sortArms(getFilteredArms());
 }
 
 function getDivider(arm) {
-  if (state.shuffled) return null;
-  if (arm.pick) return { key: 'intricate', label: 'Most intricate' };
+  if (state.filter === 'All' || state.shuffled) return null;
   if (!dividesByEra()) {
     return { key: arm.region, label: getRegionLabel(arm.region) };
   }
@@ -254,14 +243,15 @@ const step = (delta) => openViewer((state.index + delta + state.list.length) % s
 
 filterEl.addEventListener('change', () => {
   state.filter = filterEl.value;
+  state.shuffled = false;
   renderGrid();
   // The header is sticky, so the filter can change while the old list is scrolled far down.
   if (gridEl.getBoundingClientRect().top < 0) gridEl.scrollIntoView({ behavior: 'instant' });
 });
 
 shuffleBtn.addEventListener('click', () => {
-  state.shuffled = !state.shuffled;
-  shuffleBtn.setAttribute('aria-pressed', String(state.shuffled));
+  if (state.filter === 'All') allOrder = shuffle(ARMS);
+  else state.shuffled = true;
   renderGrid();
 });
 
