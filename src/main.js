@@ -42,7 +42,7 @@ app.innerHTML = `
       </button>
     </div>
   </header>
-  <p class="intro">Every crown, beast, and border in a coat of arms was put there for a reason. Pick one and zoom in to see how it was drawn.</p>
+  <p class="intro">92 coats of arms from Europe, the Americas, Asia, and Africa. Each has a date and a short note on its history. Select one to zoom in.</p>
   <main class="grid" id="grid" aria-live="polite"></main>
   <footer class="footer">
     <p>Every image comes from Wikimedia Commons, resized and converted to WebP. Many are under Creative Commons licenses, so each artist is credited in the viewer and below. Images under a ShareAlike license stay under that license here.</p>
