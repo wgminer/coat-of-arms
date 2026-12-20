@@ -1,6 +1,6 @@
 # Coats of Arms
 
-92 coats of arms, most of them European, with zoomable images and notes on their history. https://williamminer.com/coat-of-arms/
+91 coats of arms from around the world and through history, with zoomable images and notes on each. https://williamminer.com/coat-of-arms/
 
 Plain JavaScript and Vite. Pushing to `main` builds and publishes the site with GitHub Actions.
 

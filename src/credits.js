@@ -434,13 +434,6 @@ export const CREDITS = {
     "required": false,
     "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Germany.svg"
   },
-  "Reichsadler.svg": {
-    "author": "RsVe.",
-    "license": "Public domain",
-    "licenseUrl": "",
-    "required": false,
-    "source": "https://commons.wikimedia.org/wiki/File:Reichsadler_Deutsches_Reich_(1935%E2%80%931945).svg"
-  },
   "Coat of arms of Prussia.svg": {
     "author": "David Liuzzo",
     "license": "Attribution",

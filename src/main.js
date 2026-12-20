@@ -1,12 +1,10 @@
 import './style.css';
 import {
   ARMS,
-  FILTER_LABELS,
   getEraLabel,
   getEraOrder,
   getRegionLabel,
   getRegionOrder,
-  labelToRegionId,
 } from './data.js';
 import { CREDITS } from './credits.js';
 import { createZoom } from './zoom.js';
@@ -23,6 +21,15 @@ function creditHtml(arm) {
   return `${escapeHtml(author)}. ${licenseUrl ? link(licenseUrl, name) : name}. ${link(source, 'Original file')}`;
 }
 
+// The nine regions in data.js, grouped so the filter stays short.
+const GROUPS = [
+  { label: 'All' },
+  { label: 'France', regions: ['france'] },
+  { label: 'Spain and Italy', regions: ['spain', 'italy'] },
+  { label: 'Rest of Europe', regions: ['luxembourg', 'britain', 'europe', 'orders'] },
+  { label: 'Rest of the world', regions: ['americas', 'asia'] },
+];
+
 const state = {
   filter: 'All',
   shuffled: false,
@@ -36,16 +43,23 @@ app.innerHTML = `
   <header class="header" id="header">
     <h1 class="title">Coats of Arms</h1>
     <div class="controls">
-      <div class="chips" id="chips"></div>
+      <select class="filter" id="filter" aria-label="Region" autocomplete="off">
+        ${GROUPS.map(({ label }) => `<option>${label}</option>`).join('')}
+      </select>
       <button class="shuffle-btn" id="shuffle-btn" type="button" aria-pressed="false">
         Shuffle
       </button>
     </div>
   </header>
-  <p class="intro">Coats of Arms around the world and through history</p>
+  <section class="intro">
+    <p class="tagline">${ARMS.length} coats of arms from around the world and through history.</p>
+    <p>A coat of arms is a design, usually on a shield, that identifies a person, family, city, or country. European nobles started using them in the 1100s. The name comes from the coat knights wore over their armor, which carried the same design.</p>
+    <p>The official version is actually a written description, called a blazon. Artists draw from the words, so two drawings of the same arms can look pretty different and both be right. There's a color rule too: gold and silver can't go on each other, and neither can two colors. And sharing a last name doesn't get you a coat of arms. In England, they come from the College of Arms and belong to one person.</p>
+    <p><a href="https://en.wikipedia.org/wiki/Coat_of_arms" target="_blank" rel="noopener noreferrer">Read more on Wikipedia</a></p>
+  </section>
   <main class="grid" id="grid" aria-live="polite"></main>
   <footer class="footer">
-    <p>Every image comes from Wikimedia Commons, resized and converted to WebP. Many are under Creative Commons licenses, so each artist is credited in the viewer and below. Images under a ShareAlike license stay under that license here.</p>
+    <p>These drawings are from Wikimedia Commons. I resized them and saved them as WebP files. The artist and license for each one are listed below, and anything marked BY-SA is still under that license here.</p>
     <details class="credits">
       <summary>Image credits</summary>
       <ul>${ARMS.map((arm) => `<li>${escapeHtml(arm.title)}: ${creditHtml(arm)}</li>`).join('')}</ul>
@@ -76,7 +90,7 @@ app.innerHTML = `
 `;
 
 const header = document.getElementById('header');
-const chipsEl = document.getElementById('chips');
+const filterEl = document.getElementById('filter');
 const shuffleBtn = document.getElementById('shuffle-btn');
 const gridEl = document.getElementById('grid');
 const $ = (id) => document.getElementById(id);
@@ -86,10 +100,13 @@ const viewerStatus = $('viewer-status');
 const zoom = createZoom($('viewer-stage'), viewerImage);
 let opener = null;
 
+const activeRegions = () => GROUPS.find((group) => group.label === state.filter).regions;
+// A single region is divided by era, anything wider by region.
+const dividesByEra = () => activeRegions()?.length === 1;
+
 function getFilteredArms() {
-  if (state.filter === 'All') return [...ARMS];
-  const regionId = labelToRegionId(state.filter);
-  return ARMS.filter((arm) => arm.region === regionId);
+  const regions = activeRegions();
+  return regions ? ARMS.filter((arm) => regions.includes(arm.region)) : [...ARMS];
 }
 
 function sortArms(arms) {
@@ -102,7 +119,7 @@ function sortArms(arms) {
     return copy;
   }
 
-  if (state.filter === 'All') {
+  if (!dividesByEra()) {
     return [...arms].sort((a, b) => {
       const byRegion = getRegionOrder(a.region) - getRegionOrder(b.region);
       return byRegion !== 0 ? byRegion : a.dateSort - b.dateSort;
@@ -127,6 +144,21 @@ const INTRICATE = [
   'royal-coat-of-arms-of-the-united-kingdom',
 ];
 
+// Solid black emblems, flipped to white so they show on the black page.
+const INVERTED = ['coat-of-arms-of-iran', 'national-emblem-of-india'];
+
+// Black eagles with no shield behind them, outlined so they show on the black page.
+const OUTLINED = [
+  'coat-of-arms-of-austria',
+  'coat-of-arms-of-prussia',
+  'middle-coat-of-arms-of-the-russian-empire',
+  'lesser-coat-of-arms-of-russian-empire',
+];
+const artClass = (arm) => {
+  if (INVERTED.includes(slugOf(arm))) return 'inverted';
+  return OUTLINED.includes(slugOf(arm)) ? 'outlined' : '';
+};
+
 function getVisibleList() {
   const list = sortArms(getFilteredArms());
   if (state.filter !== 'All' || state.shuffled) return list;
@@ -137,22 +169,10 @@ function getVisibleList() {
 function getDivider(arm) {
   if (state.shuffled) return null;
   if (arm.pick) return { key: 'intricate', label: 'Most intricate' };
-  if (state.filter === 'All') {
+  if (!dividesByEra()) {
     return { key: arm.region, label: getRegionLabel(arm.region) };
   }
   return { key: arm.era, label: getEraLabel(arm.era) };
-}
-
-function renderChips() {
-  chipsEl.innerHTML = FILTER_LABELS.map(
-    (label) => `
-      <button
-        class="chip${state.filter === label ? ' chip--active' : ''}"
-        type="button"
-        data-filter="${label}"
-      >${label}</button>
-    `
-  ).join('');
 }
 
 function renderTile(arm, index) {
@@ -160,7 +180,7 @@ function renderTile(arm, index) {
   return `
     <article class="tile" data-index="${index}" tabindex="0">
       <div class="tile-image-wrap">
-        <img class="tile-image" src="${asset('thumbs', arm)}" alt="${arm.title}" loading="lazy" />
+        <img class="tile-image ${artClass(arm)}" src="${asset('thumbs', arm)}" alt="${arm.title}" loading="lazy" />
       </div>
       <p class="tile-caption">
         <span class="tile-title">${arm.title}</span>
@@ -200,6 +220,7 @@ function openViewer(index) {
 
   // Show the small image at once, then swap in the large one without moving the view.
   viewerImage.alt = arm.title;
+  viewerImage.className = `viewer-image ${artClass(arm)}`;
   zoom.load(asset('thumbs', arm));
   viewerStatus.textContent = 'Loading detail';
   const large = new Image();
@@ -231,18 +252,16 @@ function closeViewer() {
 
 const step = (delta) => openViewer((state.index + delta + state.list.length) % state.list.length);
 
-chipsEl.addEventListener('click', (e) => {
-  const btn = e.target.closest('[data-filter]');
-  if (!btn) return;
-  state.filter = btn.dataset.filter;
-  renderChips();
+filterEl.addEventListener('change', () => {
+  state.filter = filterEl.value;
   renderGrid();
+  // The header is sticky, so the filter can change while the old list is scrolled far down.
+  if (gridEl.getBoundingClientRect().top < 0) gridEl.scrollIntoView({ behavior: 'instant' });
 });
 
 shuffleBtn.addEventListener('click', () => {
   state.shuffled = !state.shuffled;
   shuffleBtn.setAttribute('aria-pressed', String(state.shuffled));
-  shuffleBtn.textContent = state.shuffled ? 'Chronological' : 'Shuffle';
   renderGrid();
 });
 
@@ -294,7 +313,6 @@ window.addEventListener(
   { passive: true }
 );
 
-renderChips();
 renderGrid();
 
 const linked = state.list.findIndex((arm) => slugOf(arm) === location.hash.slice(1));
