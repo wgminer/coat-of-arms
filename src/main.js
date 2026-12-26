@@ -75,7 +75,7 @@ app.innerHTML = `
       <button id="zoom-reset" type="button" aria-label="Fit to screen">Fit</button>
       <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
     </div>
-    <button class="viewer-close" id="viewer-close" type="button" aria-label="Close">&times;</button>
+    <button class="viewer-close" id="viewer-close" type="button" aria-label="Close"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="m1 1 10 10M11 1 1 11"/></svg></button>
     <aside class="viewer-info">
       <p class="viewer-meta" id="viewer-meta"></p>
       <h2 class="viewer-title" id="viewer-title"></h2>
